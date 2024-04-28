@@ -4,7 +4,7 @@ En esta sección se describen los problemas que fueron trabajados como parte del
 
 ---
 
-## Parte 1
+## Ejercicios
 
 **Enlace:** [Ejercicios en Python - Parte 1](https://pythondiario.com/2013/05/ejercicios-en-python-parte-1.html)
 
