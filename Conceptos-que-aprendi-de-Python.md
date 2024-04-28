@@ -143,4 +143,21 @@ except TipoDeError:
     # Código para manejar el error
 ```
 
+## 14. Importar metodos o funciones de otros archivos .py
 
+Para importar métodos o funciones específicas de otros archivos .py, puedes utilizar la palabra clave from seguida del nombre del archivo (sin la extensión .py) y luego import seguido del nombre de la función o método que deseas importar. Por ejemplo:
+
+```python
+from archivo import funcion
+``` 
+
+## 15. Tipo print usando 2f
+
+Cuando usas el especificador de formato :.2f en una cadena de formato f con la función print, estás indicando que deseas que un número decimal se muestre con dos lugares decimales. Por ejemplo:
+
+```python
+numero = 123.456
+print(f"El número es {numero:.2f}")
+``` 
+
+Esto imprimirá "El número es 123.46", ya que se redondea a dos decimales. El .2f se utiliza para especificar cuántos lugares decimales deseas mostrar.
