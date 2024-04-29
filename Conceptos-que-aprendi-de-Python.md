@@ -161,3 +161,23 @@ print(f"El número es {numero:.2f}")
 ``` 
 
 Esto imprimirá "El número es 123.46", ya que se redondea a dos decimales. El .2f se utiliza para especificar cuántos lugares decimales deseas mostrar.
+
+## 16. Uso de un bucle while para mantener la ejecución del programa
+
+En algunos casos, es útil utilizar un bucle while True para mantener la ejecución del programa hasta que el usuario decida salir. Esto se puede lograr mediante la verificación de una condición dentro del bucle y la interrupción del bucle cuando se cumple cierta condición, como la selección del usuario para salir del programa.
+
+```python
+while True:
+    # Código que se ejecuta repetidamente
+    opcion_salida = input("Si desea salir presion 1 o de lo contrario presione otro numero: ")
+    if opcion_salida == '1':
+        break
+``` 
+
+En este ejemplo, el bucle while True se ejecutará indefinidamente hasta que el usuario ingrese '1' para salir del programa. Una vez que se detecta esta entrada, el bucle se rompe utilizando la declaración break, lo que termina la ejecución del programa.
+
+Agregar un bucle while True de esta manera puede ser útil para mantener la interactividad del programa y permitir al usuario tomar decisiones continuas durante la ejecución.
+
+Con esta adición, cubres una técnica comúnmente utilizada para mantener la ejecución de un programa mientras se proporciona una opción para salir cuando el usuario lo desee.
+
+
