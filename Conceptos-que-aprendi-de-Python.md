@@ -180,4 +180,44 @@ Agregar un bucle while True de esta manera puede ser útil para mantener la inte
 
 Con esta adición, cubres una técnica comúnmente utilizada para mantener la ejecución de un programa mientras se proporciona una opción para salir cuando el usuario lo desee.
 
+## 17. Función sum
+
+La función sum() en Python se utiliza para calcular la suma de elementos en una lista. Por ejemplo:
+
+```python
+numeros = [1, 2, 3, 4, 5]
+suma = sum(numeros)
+print(suma)  # Salida: 15
+```
+
+## 18. Convertir un entero ingresado en una lista de enteros
+
+Para convertir un número entero ingresado por el usuario en una lista de enteros, puedes hacerlo de la siguiente manera:
+
+```python
+numero = [int(x) for x in str(int(input("Ingrese su numero: ")))]
+```
+
+## 19. Manejo del rango en el bucle for
+
+El rango en un bucle for puede manejarse de la siguiente manera:
+
+```python
+for i in range(1, 100):
+    # Código que se ejecuta para cada valor de i desde 1 hasta 99
+```
+
+## 20. Convertir una lista de enteros en un entero
+
+Para convertir una lista de enteros en un solo entero, puedes usar la función join() junto con map() y str() para convertir los enteros en cadenas y luego unirlas. Por ejemplo:
+
+```python
+pares = [1, 2, 3, 4]
+numero_entero = int(''.join(map(str, pares)))
+print(numero_entero)  # Salida: 1234
+```
+
+
+
+
 
