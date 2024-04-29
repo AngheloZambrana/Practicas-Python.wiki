@@ -50,3 +50,17 @@
 - [Ejercicio 2](#ejercicio-2-4)
 - [Ejercicio 3](#ejercicio-3-4)
 
+
+## Ejercicios - Parte 5
+
+- [Ejercicio 1](#ejercicio-1-5)
+
+## Ejercicios - Parte 6
+
+- [Ejercicio 1](#ejercicio-1-6)
+- [Ejercicio 2](#ejercicio-2-6)
+- [Ejercicio 3](#ejercicio-3-6)
+- [Ejercicio 4](#ejercicio-4-6)
+- [Ejercicio 5](#ejercicio-5-6)
+- [Ejercicio 6](#ejercicio-6-6)
+- [Ejercicio 7](#ejercicio-7-6)
