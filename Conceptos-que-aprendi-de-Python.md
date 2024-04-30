@@ -217,7 +217,128 @@ numero_entero = int(''.join(map(str, pares)))
 print(numero_entero)  # Salida: 1234
 ```
 
+## 21. Uso del operador de módulo (%) y (//) 
+
+El operador de módulo (%) en Python se utiliza para obtener el residuo de una división entre dos números. Por ejemplo:
+
+```python
+residuo = 10 % 3
+print(residuo)  # Salida: 1
+```
+
+Por otro lado, el operador (//) en Python se utiliza para obtener el cociente entero de una división, es decir, la parte entera del resultado de la división. Por ejemplo:
 
 
+```python
+cociente = 10 // 3
+print(cociente)  # Salida: 3
+```
+
+El operador de módulo es útil para verificar si un número es divisible por otro y para realizar operaciones relacionadas con ciclos.
+
+## 22. Ingresar una lista de strings
+
+Para ingresar una lista de strings en Python, puedes utilizar la función input() junto con el método split(). Por ejemplo:
+
+```python
+lista = input("Ingrese su lista de datos separados por espacios: ").split()
+```
+
+## 23. Conversión de formatos de strings
+
+Python proporciona métodos para convertir el formato de strings. Puedes convertir un string a minúsculas, mayúsculas o capitalizado (inicial en mayúscula) utilizando los métodos lower(), upper() y title(), respectivamente. Por ejemplo:
+
+```python
+nombre_completo = "juan perez"
+print(nombre_completo.lower())  # Salida: juan perez
+print(nombre_completo.upper())  # Salida: JUAN PEREZ
+print(nombre_completo.title())  # Salida: Juan Perez
+```
+
+Estos métodos son útiles para normalizar el formato de los strings según sea necesario en tu programa.
+
+## 24. Obtener la longitud de un string ingresado
+
+Puedes obtener la longitud de un string ingresado utilizando la función len() directamente sobre la entrada del usuario. Por ejemplo:
+
+```python
+nombre = input("Ingrese su nombre: ")
+longitud = len(nombre)
+print(longitud)
+```
+
+Esto imprimirá la cantidad de caracteres en el string ingresado por el usuario.
+
+## 25. Invertir un string
+
+Para invertir un string en Python, puedes utilizar la técnica de slicing. Por ejemplo:
+
+
+```python
+mi_string = "Hola mundo"
+mi_string_invertido = mi_string[::-1]
+print("String invertido:", mi_string_invertido)
+```
+
+## 26. Insertar un elemento en una posición específica de una lista
+
+Puedes insertar un elemento en una posición específica de una lista utilizando el método insert(). Por ejemplo:
+
+```python
+mi_lista = [1, 2, 3, 4, 5]
+
+# Insertar el número 10 en la posición 2
+mi_lista.insert(2, 10)
+
+print(mi_lista)  # Salida: [1, 2, 10, 3, 4, 5]
+```
+Esto insertará el número 10 en la posición 2 de la lista.
+
+## 27. Dividir cadenas en base a caracteres
+
+Para dividir una cadena en Python en base a ciertos caracteres, puedes utilizar el método split(). Por ejemplo, para dividir una fecha en día, mes y año:
+
+```python
+fecha_str = input("Ingrese su fecha de nacimiento (dd/mm/aaaa): ")
+dia, mes, año = map(int, fecha_str.split('/'))
+```
+
+Esto dividirá la cadena de fecha ingresada por el usuario en sus componentes individuales (día, mes y año), asumiendo que la fecha está separada por "/".
+
+## 28. Uso de formato específico en el print formato {variable:02d}
+
+Al usar {variable:02d} en una cadena de formato f con la función print en Python, estás especificando que deseas que un número entero se muestre con al menos dos dígitos, agregando ceros a la izquierda si es necesario. Por ejemplo:
+
+```python
+dia = 5
+mes = 7
+año = 2024
+print(f"Su fecha de nacimiento es {dia:02d}/{mes:02d}/{año}")
+```
+
+Esto imprimirá "Su fecha de nacimiento es 05/07/2024", con los números de día y mes mostrados con dos dígitos cada uno.
+
+## 29. Uso de enumerate en un bucle for
+
+La función enumerate() en Python se utiliza para agregar un contador a un iterable y devolverlo como un objeto enumerado. Es útil para obtener tanto el índice como el valor de los elementos en un bucle for. Por ejemplo:
+
+
+```python
+productos = ["manzana", "banana", "naranja"]
+for index, producto in enumerate(productos, start=1):
+    print(f"Producto {index}: {producto}")
+```
+
+Esto imprimirá cada producto junto con su índice, comenzando desde 1.
+
+## 30. Uso del método strip()
+
+El método strip() en Python se utiliza para eliminar caracteres especificados (por defecto, espacios en blanco) del principio y el final de un string. Por ejemplo:
+
+```python
+texto = "   Hola mundo   "
+texto_limpio = texto.strip()
+print(texto_limpio)  # Salida: "Hola mundo"
+```
 
 
