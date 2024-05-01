@@ -394,3 +394,98 @@ a = ((1, 2, 3),
 ```
 
 En este ejemplo, a es una tupla que contiene dos tuplas internas. Cada una de estas tuplas internas puede contener cualquier cantidad de elementos. Las tuplas son útiles cuando necesitas agrupar datos que no deberían cambiar.
+
+## 35. Crear un diccionario en Python
+
+Puedes crear un diccionario en Python utilizando llaves {} y separando cada par clave-valor con dos puntos :. Por ejemplo:
+
+```python
+mi_diccionario = {"nombre": "Juan", "edad": 25, "ciudad": "Madrid"}
+```
+
+## 36. Acceder a elementos del diccionario en Python
+
+Puedes acceder a los valores del diccionario utilizando la clave correspondiente dentro de corchetes []. Por ejemplo:
+
+```python
+print(mi_diccionario["nombre"])  # Imprimirá "Juan"
+```
+
+## 37. Agregar elementos al diccionario en Python
+
+Puedes agregar nuevos pares clave-valor al diccionario simplemente asignando un valor a una nueva clave. Por ejemplo:
+
+
+```python
+mi_diccionario["profesión"] = "Ingeniero"
+```
+
+## 38. Modificar valores en el diccionario en Python
+
+Si deseas cambiar el valor asociado a una clave específica, simplemente asigna un nuevo valor a esa clave. Por ejemplo:
+
+```python
+mi_diccionario["edad"] = 26
+```
+
+## 39. Eliminar elementos del diccionario en Python
+
+Puedes eliminar un par clave-valor utilizando la palabra clave del. Por ejemplo:
+
+```python
+del mi_diccionario["ciudad"]
+```
+
+## 40. Verificar si una clave existe en el diccionario en Python
+
+Puedes utilizar el operador in para verificar si una clave existe en el diccionario. Por ejemplo:
+
+```python
+if "nombre" in mi_diccionario:
+    print("La clave 'nombre' existe en el diccionario.")
+```
+
+## 41. Convertir la primera letra de una cadena en mayúscula en Python
+
+Para convertir la primera letra de una cadena en mayúscula en Python, puedes usar el método capitalize(). Por ejemplo:
+
+```python
+pedido = input("Ingrese la fruta que desea comprar: ").capitalize()
+```
+
+## 42. Iterar sobre un diccionario en Python
+
+Puedes usar un bucle for para iterar sobre un diccionario en Python. Puedes utilizar el método items() para iterar sobre los pares clave-valor. Por ejemplo:
+
+```python
+asignaturas = {"Matemáticas": 5, "Física": 4, "Química": 4}
+
+for materia, credito in asignaturas.items():
+    print(f"La asignatura {materia} tiene {credito} créditos.")
+```
+
+## 43. Uso de caracteres especiales en Python para formato de salida
+
+Puedes utilizar caracteres especiales como \n para nueva línea y \t para tabulación al hacer print() en Python. Por ejemplo:
+
+
+```python
+print("Esta es una línea.\nEsta es otra línea.")
+print("Primera columna\tSegunda columna")
+```
+
+## 44. Uso de items()
+
+El método items() en Python se utiliza para obtener una vista de los pares clave-valor de un diccionario. Cada par clave-valor se devuelve como una tupla en una lista. Por ejemplo:
+
+```python
+mi_diccionario = {"nombre": "Juan", "edad": 25, "ciudad": "Madrid"}
+print(mi_diccionario.items())
+```
+
+Esto producirá:
+
+```python
+dict_items([('nombre', 'Juan'), ('edad', 25), ('ciudad', 'Madrid')])
+```
+Cada elemento en la lista devuelta por items() es una tupla que contiene una clave y su valor correspondiente del diccionario. Este método es útil cuando necesitas iterar sobre todos los elementos de un diccionario y trabajar con ambos, las claves y los valores.
