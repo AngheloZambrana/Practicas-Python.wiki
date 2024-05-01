@@ -341,4 +341,56 @@ texto_limpio = texto.strip()
 print(texto_limpio)  # Salida: "Hola mundo"
 ```
 
+## 31. Copia superficial (shallow copy) de la lista
 
+Una copia superficial de una lista en Python se realiza utilizando la sintaxis de segmentación. Esto crea una nueva lista que contiene los mismos elementos que la lista original. Es importante tener en cuenta que, aunque la lista resultante es nueva, los elementos dentro de ella son los mismos objetos que los de la lista original. Por lo tanto, si modificas uno de los elementos en la copia superficial, también se verá afectado en la lista original.
+
+```python
+lista_original = [1, 2, 3, 4, 5]
+copia_superficial = lista_original[:]
+```
+
+En este ejemplo, copia_superficial contendrá los mismos elementos que lista_original, pero cualquier modificación realizada en copia_superficial no afectará a lista_original.
+
+## 32. Uso de booleanos en Python
+
+Los booleanos en Python son un tipo de dato que puede tener uno de dos valores: True o False. Estos valores se utilizan para representar el estado de verdad de una expresión o condición.
+
+Por ejemplo, puedes usar un booleano para verificar si una cadena es un palíndromo:
+
+```python
+cadena = "anita lava la tina"
+es_palindromo = (cadena == cadena[::-1])
+print(es_palindromo)  # Salida: True
+```
+
+Aquí, es_palindromo será True si la cadena es un palíndromo, de lo contrario será False.
+
+## 33. Ordenar una lista en Python
+
+Para ordenar una lista en Python, puedes utilizar el método sort(). Por defecto, este método ordenará la lista en orden ascendente. Si deseas ordenar en orden descendente, puedes pasar el argumento reverse=True al método sort().
+
+```python
+precios = [50, 75, 46, 22, 80, 65, 8]
+
+# Ordenar la lista en orden ascendente
+precios.sort()
+print(precios)  # Salida: [8, 22, 46, 50, 65, 75, 80]
+
+# Ordenar la lista en orden descendente
+precios.sort(reverse=True)
+print(precios)  # Salida: [80, 75, 65, 50, 46, 22, 8]
+```
+
+En este ejemplo, precios se ordena en orden ascendente y descendente respectivamente.
+
+## 34. Manejo de más de una lista en una variable
+
+Para manejar más de una lista en una variable en Python, puedes utilizar estructuras de datos como tuplas. Las tuplas son secuencias inmutables de elementos.
+
+```python
+a = ((1, 2, 3),
+     (4, 5, 6))
+```
+
+En este ejemplo, a es una tupla que contiene dos tuplas internas. Cada una de estas tuplas internas puede contener cualquier cantidad de elementos. Las tuplas son útiles cuando necesitas agrupar datos que no deberían cambiar.
